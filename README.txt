@@ -1,28 +1,21 @@
 LUCREZIA CARBONI — SITO MULTIPAGINA
 
 File inclusi:
-- index.html: homepage / presentazione generale
-- ai-design.html: landing page AI & Design
-- theatre.html: landing page Theatre
-- creative.html: Creative Journal
+- index.html: homepage
+- ai-design.html: profilo professionale, esperienze, formazione e Vergora
+- theatre.html: portfolio teatrale, crediti e showreel
+- creative.html: poesie e spoken word
 
 Installazione:
-1. Copia questi quattro file nella cartella principale del progetto, accanto alla cartella css/.
+1. Copia i quattro file HTML nella root del repository GitHub Pages.
 2. Mantieni le cartelle esistenti css/, js/ e assets/ nella stessa struttura.
-3. Il sito continua a richiamare css/style.css, js/main.js e le immagini già presenti in assets/images/.
+3. I file continuano a richiamare css/style.css, js/main.js e le immagini in assets/images/.
 
-Nota:
-È stata mantenuta la struttura delle classi CSS del sito originale per riutilizzare il design esistente. Il JavaScript e il CSS originali non erano inclusi nel materiale ricevuto, quindi non sono stati modificati. La gestione IT/EN dipende dalle traduzioni già presenti in js/main.js: i nuovi testi andranno aggiunti al relativo dizionario per avere la traduzione completa.
+Link Google Drive da configurare:
+- creative.html: cerca INSERISCI_ID_FILE_AUDIO e sostituisci il link segnaposto con il link di condivisione dell’audio.
+- theatre.html: cerca INSERISCI_ID_FILE_SHOWREEL e sostituisci il link segnaposto con il link di condivisione del video.
+Imposta entrambi i file su “Chiunque abbia il link – Lettore”.
 
+Nota importante: CSS e JavaScript non sono inclusi in questo archivio perché non erano disponibili nel materiale ricevuto. La struttura HTML riutilizza le classi del sito attuale. Il selettore IT/EN dipende dalle traduzioni presenti in js/main.js; le nuove stringhe andranno aggiunte al dizionario per tradurre anche i contenuti aggiornati.
 
-LINK GOOGLE DRIVE DA CONFIGURARE
-I collegamenti per audio e showreel sono già predisposti. Devi solo sostituire gli URL segnaposto con i link di condivisione Google Drive.
-
-1. Carica l’audio slam poetry su Google Drive. Clicca Condividi → Accesso generale → Chiunque abbia il link (Lettore), quindi copia il link.
-2. In creative.html cerca INSERISCI_ID_FILE_AUDIO e sostituisci l’intero URL segnaposto con il link di condivisione dell’audio.
-3. Carica lo showreel su Google Drive, imposta la stessa autorizzazione e copia il link.
-4. In theatre.html cerca INSERISCI_ID_FILE_SHOWREEL e sostituisci l’intero URL segnaposto con il link di condivisione del video.
-
-I link si apriranno su Google Drive in una nuova scheda. Non è necessario caricare i file audio/video nel repository GitHub.
-
-La pagina Creative contiene nove poesie in sezioni espandibili. I testi sono stati riportati mantenendo la lineazione e la formulazione ricevute.
+La pagina AI & Design è stata ampliata usando il CV e le informazioni pubbliche del profilo LinkedIn. Le attività di Aeroporti di Roma sono descritte a livello generale, senza riportare dettagli interni o informazioni riservate.
